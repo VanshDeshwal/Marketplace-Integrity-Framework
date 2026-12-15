@@ -15,7 +15,7 @@ Frontend UX
 
 Deployment
 Frontend (GitHub Pages)
-- Custom domain: marketplace.vanshdeshwal.dev
+- Custom domain: marketplace.deshwal.fyi
 - Workflow: .github/workflows/frontend-pages.yml auto-deploys on pushes touching frontend/
 - CNAME file included under frontend/CNAME
 

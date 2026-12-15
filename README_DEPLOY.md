@@ -4,7 +4,7 @@ This project splits concerns so the backend doesn’t serve images. Images and t
 
 ## Components
 
-- Frontend (static): GitHub Pages at https://marketplace.vanshdeshwal.dev
+- Frontend (static): GitHub Pages at https://marketplace.deshwal.fyi
 - Backend (API): Azure Web App at https://api.marketplace.vanshdeshwal.dev
 - Media (images):
   - Production: Azure Blob Storage with a CDN/custom domain, e.g. https://assets.marketplace.vanshdeshwal.dev

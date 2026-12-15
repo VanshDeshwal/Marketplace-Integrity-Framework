@@ -3,7 +3,7 @@
 ## Current Production Setup ✅
 
 ### 🌐 Domain Architecture
-- **Frontend**: `marketplace.vanshdeshwal.dev` (GitHub Pages)
+- **Frontend**: `marketplace.deshwal.fyi` (GitHub Pages)
 - **Backend API**: `api.marketplace.vanshdeshwal.dev` (Azure App Service)
 - **Storage**: `marketplacestoragevd.blob.core.windows.net/catalog` (Azure Blob Storage)
 
@@ -43,12 +43,12 @@ DATABASE_CONNECTION_STRING (optional)
 ```env
 REACT_APP_API_URL=https://api.marketplace.vanshdeshwal.dev
 REACT_APP_ENV=production
-PUBLIC_URL=https://marketplace.vanshdeshwal.dev
+PUBLIC_URL=https://marketplace.deshwal.fyi
 ```
 
 #### Backend Production
 ```env
-CORS_ORIGINS=https://marketplace.vanshdeshwal.dev
+CORS_ORIGINS=https://marketplace.deshwal.fyi
 LOG_LEVEL=INFO
 DEVELOPMENT=false
 AZURE_STORAGE_CONNECTION_STRING={connection_string}
@@ -58,13 +58,13 @@ AZURE_STORAGE_CONNECTION_STRING={connection_string}
 
 ```dns
 # Add these CNAME records to your DNS provider:
-marketplace.vanshdeshwal.dev → vanshdeshwal.github.io
+marketplace.deshwal.fyi → vanshdeshwal.github.io
 api.marketplace.vanshdeshwal.dev → marketplace-integrity-api.azurewebsites.net
 ```
 
 ### 🔍 Health Check URLs
 
-- **Frontend**: https://marketplace.vanshdeshwal.dev
+- **Frontend**: https://marketplace.deshwal.fyi
 - **Backend**: https://api.marketplace.vanshdeshwal.dev/health
 - **API Docs**: https://api.marketplace.vanshdeshwal.dev/docs
 

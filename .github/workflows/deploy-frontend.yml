@@ -55,9 +55,9 @@ jobs:
           enable_jekyll: false
           keep_files: false
           force_orphan: true
-          cname: marketplace.vanshdeshwal.dev
+          cname: marketplace.deshwal.fyi
 
       - name: Deployment Summary
         run: |
           echo "🚀 Frontend deployed to GitHub Pages (branch: gh-pages)"
-          echo "🌐 URL: https://marketplace.vanshdeshwal.dev"
+          echo "🌐 URL: https://marketplace.deshwal.fyi"
