@@ -3,7 +3,7 @@
 ## 🌐 Production Architecture
 
 ### Current Deployment Setup
-- **Frontend**: `marketplace.vanshdeshwal.dev` (GitHub Pages)
+- **Frontend**: `marketplace.deshwal.fyi` (GitHub Pages)
 - **Backend API**: `api.marketplace.vanshdeshwal.dev` (Azure App Service)
 - **Storage**: Azure Blob Storage (`marketplacestoragevd.blob.core.windows.net`)
 - **Database**: Azure Database for PostgreSQL (optional)
@@ -150,13 +150,13 @@ AZURE_STORAGE_CONTAINER=marketplace-images
    ```bash
    # Go to repository Settings > Pages
    # Source: GitHub Actions
-   # Custom domain: marketplace.vanshdeshwal.dev
+   # Custom domain: marketplace.deshwal.fyi
    ```
 
 2. **DNS Configuration**:
    ```dns
    # Add CNAME record in your DNS provider:
-   marketplace.vanshdeshwal.dev → vanshdeshwal.github.io
+   marketplace.deshwal.fyi → vanshdeshwal.github.io
    ```
 
 3. **Automatic Deployment**:
@@ -171,16 +171,16 @@ AZURE_STORAGE_CONTAINER=marketplace-images
    ```env
    REACT_APP_API_URL=https://api.marketplace.vanshdeshwal.dev
    REACT_APP_ENV=production
-   PUBLIC_URL=https://marketplace.vanshdeshwal.dev
+   PUBLIC_URL=https://marketplace.deshwal.fyi
    ```
 
 ### Verify Deployment
 ```bash
 # Check deployment status
-curl -s https://marketplace.vanshdeshwal.dev
+curl -s https://marketplace.deshwal.fyi
 
 # Check API connectivity
-curl -s https://marketplace.vanshdeshwal.dev/static/js/main.*.js | grep "api.marketplace.vanshdeshwal.dev"
+curl -s https://marketplace.deshwal.fyi/static/js/main.*.js | grep "api.marketplace.vanshdeshwal.dev"
 ```
 
 ---
@@ -228,7 +228,7 @@ curl -s https://marketplace.vanshdeshwal.dev/static/js/main.*.js | grep "api.mar
 ### Environment Configuration
 ```bash
 # Azure App Settings (via Azure portal or CLI)
-CORS_ORIGINS=https://marketplace.vanshdeshwal.dev
+CORS_ORIGINS=https://marketplace.deshwal.fyi
 LOG_LEVEL=INFO
 DEVELOPMENT=false
 AZURE_STORAGE_CONNECTION_STRING={connection_string}

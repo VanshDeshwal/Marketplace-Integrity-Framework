@@ -20,7 +20,7 @@ app.add_middleware(
         "http://127.0.0.1",
         "http://localhost:3000",
         "http://127.0.0.1:3000",
-        "https://marketplace.vanshdeshwal.dev",
+        "https://marketplace.deshwal.fyi",
         "https://vanshdeshwal.github.io",
     ],
     allow_origin_regex=".*",    # also allow any other origin (dev-friendly)
